@@ -1,0 +1,47 @@
+{
+    "id": "com.github.mattermost-plugin-stickers",
+    "name": "Stickers",
+    "description": "Sticker packs management and sticker picker for Mattermost",
+    "homepage_url": "https://github.com/squall/mattermost-plugin-stickers",
+    "support_url": "https://github.com/squall/mattermost-plugin-stickers/issues",
+    "icon_path": "assets/icon.svg",
+    "version": "0.1.0",
+    "min_server_version": "9.0.0",
+    "server": {
+        "executables": {
+            "linux-amd64": "server/dist/plugin-linux-amd64",
+            "linux-arm64": "server/dist/plugin-linux-arm64",
+            "darwin-amd64": "server/dist/plugin-darwin-amd64",
+            "darwin-arm64": "server/dist/plugin-darwin-arm64"
+        }
+    },
+    "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+    },
+    "settings_schema": {
+        "header": "Stickers Plugin Settings",
+        "settings": [
+            {
+                "key": "MaxStickerSizeKB",
+                "display_name": "Max Sticker Size (KB)",
+                "type": "number",
+                "default": 512,
+                "help_text": "Maximum file size for uploaded stickers in KB."
+            },
+            {
+                "key": "MaxStickersPerPack",
+                "display_name": "Max Stickers Per Pack",
+                "type": "number",
+                "default": 50,
+                "help_text": "Maximum number of stickers allowed in a single pack."
+            },
+            {
+                "key": "AllowUserPacks",
+                "display_name": "Allow User Packs",
+                "type": "bool",
+                "default": true,
+                "help_text": "Allow non-admin users to create personal sticker packs."
+            }
+        ]
+    }
+}

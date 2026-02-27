@@ -1,0 +1,19 @@
+# Build artifacts
+dist/
+server/dist/
+server/coverage.txt
+webapp/dist/
+
+# Dependencies
+webapp/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+server/server
